@@ -6,18 +6,18 @@
     "family_doctor",
     "gynecologist"
   ],
-  "focus_targets": 5835,
+  "focus_targets": 5837,
   "focus_resolved": 5202,
-  "focus_pending": 633,
+  "focus_pending": 635,
   "focus_verified": 81,
-  "total_targets": 7061,
-  "touched_targets": 7061,
+  "total_targets": 7063,
+  "touched_targets": 7063,
   "resolved_targets": 5838,
   "verified": 717,
   "retired_verified_preserved": 4,
   "preserved_verified_total": 721,
   "not_verified": 5121,
-  "pending": 1223,
+  "pending": 1225,
   "review": 0,
   "unique_emails": 441,
   "primary_unique_emails": 78,
@@ -154,7 +154,7 @@
       "NO_VERIFIED_PUBLIC_EMAIL": 2232,
       "PENDING_ALGO_UPGRADE": 0,
       "PENDING_RESEARCH": 0,
-      "PENDING_SEARCH_PROVIDER": 80,
+      "PENDING_SEARCH_PROVIDER": 82,
       "VERIFIED": 57
     },
     "ivf_unit": {
@@ -249,22 +249,22 @@
       "VERIFIED": 10
     }
   },
-  "processed_this_run": 6,
+  "processed_this_run": 7,
   "verified_this_run": 0,
-  "elapsed_seconds": 6.1,
-  "search_calls": 24,
+  "elapsed_seconds": 4.2,
+  "search_calls": 22,
   "search_circuit_open": true,
   "provider_stats": {
     "ddgs:yahoo": {
-      "calls": 20,
-      "successes": 0,
-      "errors": 20,
-      "results": 0
-    },
-    "ddgs:bing": {
       "calls": 22,
       "successes": 0,
       "errors": 22,
+      "results": 0
+    },
+    "ddgs:bing": {
+      "calls": 20,
+      "successes": 0,
+      "errors": 20,
       "results": 0
     },
     "ddgs:brave": {
@@ -274,16 +274,16 @@
       "results": 0
     },
     "ddgs:auto": {
-      "calls": 24,
+      "calls": 21,
       "successes": 0,
-      "errors": 24,
+      "errors": 21,
       "results": 0
     }
   },
   "http_stats": {
-    "requests": 0,
+    "requests": 2,
     "success": 0,
-    "failures": 0,
+    "failures": 2,
     "cache_hits": 0
   }
 }

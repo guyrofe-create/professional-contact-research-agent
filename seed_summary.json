@@ -1,15 +1,15 @@
 {
   "discovery_version": 8,
-  "total": 7061,
+  "total": 7063,
   "previous": 7061,
-  "moh_records_refreshed": 5677,
-  "moh_targets_retained": 5134,
+  "moh_records_refreshed": 5679,
+  "moh_targets_retained": 5136,
   "ima_official_profiles": {
     "skipped": "full IMA specialty coverage already persisted"
   },
   "categories": {
     "family_doctor": 3458,
-    "gynecologist": 2369,
+    "gynecologist": 2371,
     "lactation": 451,
     "community_clinic": 130,
     "womens_health_center": 108,
