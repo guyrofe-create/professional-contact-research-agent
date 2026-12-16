@@ -249,9 +249,9 @@
       "VERIFIED": 10
     }
   },
-  "processed_this_run": 8,
+  "processed_this_run": 7,
   "verified_this_run": 0,
-  "elapsed_seconds": 4.3,
+  "elapsed_seconds": 6.4,
   "search_calls": 23,
   "search_circuit_open": true,
   "provider_stats": {
@@ -262,21 +262,21 @@
       "results": 0
     },
     "ddgs:bing": {
-      "calls": 21,
+      "calls": 22,
       "successes": 0,
-      "errors": 21,
+      "errors": 22,
       "results": 0
     },
     "ddgs:brave": {
-      "calls": 21,
+      "calls": 22,
       "successes": 0,
-      "errors": 21,
+      "errors": 22,
       "results": 0
     },
     "ddgs:auto": {
-      "calls": 21,
+      "calls": 23,
       "successes": 0,
-      "errors": 21,
+      "errors": 23,
       "results": 0
     }
   },
